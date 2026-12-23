@@ -1,4 +1,6 @@
-history.db
 __pycache__/
+*.pyc
+history.db
 *.log
 .backup/
+.env
